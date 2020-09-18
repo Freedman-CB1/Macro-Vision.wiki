@@ -1,5 +1,7 @@
 I have tested this in Part and PartDesign. I get good results in Arch but it seems to depend on how the model was built, I think it will require some different rules.
 
+If you have objects you don't want to get processed or viewed, place them in a Part container and hide the container (with the space bar).
+
 Vision_5 has a new page edit mode. This features multiple pages of visibility setting. The settings are saved with the model. I used the pointsize fractional digits to store data. This works out very well considering the macro uses the points as control points during an edit. So I do modify pointsize between 1.00 and 1.20, I don't think you will be able to notice. The way paging works is progressive, what is hidden on page 1 will be added to the next page, there are 19 pages.
 As an example of usage: We have a ship and we want to change something in a stateroom. We might hide the hull, engines, props, windows on page 1 and other walls,doors on page 2, if there are other objects in the view then hide them in page 3 ect.......
 
